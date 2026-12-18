@@ -1,3 +1,21 @@
+# 0.11.6 / 2026-12-18
+
+  * chore(deps): update alpine docker tag to v3.25.0 (#425)
+  * chore(deps): update dependency @babel/eslint-parser to v7.29.17 (#423)
+  * chore(deps): update dependency eslint-plugin-vue to v10.13.0 (#419)
+  * chore(deps): update dependency eslint to v10.17.0 (#434)
+  * chore(deps): update dependency vue-eslint-parser to v10.5.1 (#421)
+  * chore(deps): update ghcr.io/luzifer-docker/pnpm docker tag to v11.29.1 (#432)
+  * chore(deps): update golang docker tag to v1.27.5 (#429)
+  * chore(deps): update typescript-eslint monorepo to v8.76.0 (#435)
+  * chore(sec): update transitive node dependencies
+  * fix(deps): update dependency vue-router to v5.7.1 (#433)
+  * fix(deps): update dependency vue to v3.5.47 (#424)
+  * fix(deps): update module github.com/go-git/go-git/v5 to v5.19.4 (#422)
+  * fix(deps): update module golang.org/x/image to v0.49.0 (#431)
+  * fix(deps): update module golang.org/x/net to v0.65.0 [security] (#428)
+  * fix(deps): update module helm.sh/helm/v4 to v4.3.3 (#426)
+
 # 0.11.5 / 2026-11-25
 
   * fix(deps): update dependency bootstrap to v5.3.9
