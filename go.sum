@@ -29,8 +29,9 @@ github.com/antchfx/htmlquery v1.4.0 h1:CGAP7qF7z6kJ2ipvY3ky1WJg2SFmvwWGsOUFSJ9vg
 github.com/antchfx/htmlquery v1.4.0/go.mod h1:A0wCaehSF7/InVqgmbmkTDYjH269KTBxHhxUQAdKSow=
 github.com/antchfx/jsonquery v1.4.0 h1:O4343PyjNzJObReY6uZfDSgtoXaoBourKB3dkr0gnwI=
 github.com/antchfx/jsonquery v1.4.0/go.mod h1:uOQnkMg6JupWK0kP1zfqoZgNMVJyZcmy93x3p0BCRT0=
-github.com/antchfx/xpath v1.4.0 h1:Tvlfhz9rO8UpGHHiUKC1+dqV5ajacWbQM+89ySFhF6k=
 github.com/antchfx/xpath v1.4.0/go.mod h1:i54GszH55fYfBmoZXapTHN8T8tkcHfRgLyVwwqzXNcs=
+github.com/antchfx/xpath v1.4.1 h1:aoEtnUUaSIaXzHJuZI6XwWpUgA+BI/W7w4FLCdUdCXk=
+github.com/antchfx/xpath v1.4.1/go.mod h1:i54GszH55fYfBmoZXapTHN8T8tkcHfRgLyVwwqzXNcs=
 github.com/armon/go-socks5 v0.0.0-20160902184237-e75332964ef5 h1:0CwZNZbxp69SHPdPJAN/hZIm0C4OItdklCFmMRWYpio=
 github.com/armon/go-socks5 v0.0.0-20160902184237-e75332964ef5/go.mod h1:wHh0iHkYZB8zMSxRWpUBQtwG5a7fFgvEO+odwuTv2gs=
 github.com/beorn7/perks v1.0.1 h1:VlbKKnNfV8bJzeqoa4cOKqO6bYr3WgKZxO8Z16+hsOM=
