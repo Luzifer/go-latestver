@@ -6,7 +6,7 @@ require (
 	github.com/Luzifer/go_helpers/fieldcollection v0.5.5
 	github.com/Luzifer/go_helpers/file v0.6.5
 	github.com/Luzifer/go_helpers/http v0.12.12
-	github.com/Luzifer/rconfig/v2 v2.6.3
+	github.com/Luzifer/rconfig/v2 v2.6.4
 	github.com/antchfx/htmlquery v1.4.0
 	github.com/antchfx/jsonquery v1.4.0
 	github.com/antchfx/xpath v1.4.0
@@ -101,7 +101,7 @@ require (
 	github.com/sergi/go-diff v1.4.0 // indirect
 	github.com/skeema/knownhosts v1.3.2 // indirect
 	github.com/spf13/cobra v1.10.2 // indirect
-	github.com/spf13/pflag v1.0.10 // indirect
+	github.com/spf13/pflag v1.1.0 // indirect
 	github.com/tdewolff/parse/v2 v2.25.0 // indirect
 	github.com/tetratelabs/wabin v0.0.0-20230304001439-f6f874872834 // indirect
 	github.com/tetratelabs/wazero v1.12.0 // indirect
@@ -111,6 +111,7 @@ require (
 	go.opentelemetry.io/proto/otlp v1.11.0 // indirect
 	go.yaml.in/yaml/v2 v2.4.4 // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
+	go.yaml.in/yaml/v4 v4.0.0 // indirect
 	golang.org/x/crypto v0.61.0 // indirect
 	golang.org/x/oauth2 v0.36.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
