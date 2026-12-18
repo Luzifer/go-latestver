@@ -27,9 +27,8 @@ github.com/anmitsu/go-shlex v0.0.0-20200514113438-38f4b401e2be h1:9AeTilPcZAjCFI
 github.com/anmitsu/go-shlex v0.0.0-20200514113438-38f4b401e2be/go.mod h1:ySMOLuWl6zY27l47sB3qLNK6tF2fkHG55UZxx8oIVo4=
 github.com/antchfx/htmlquery v1.4.0 h1:CGAP7qF7z6kJ2ipvY3ky1WJg2SFmvwWGsOUFSJ9vgp4=
 github.com/antchfx/htmlquery v1.4.0/go.mod h1:A0wCaehSF7/InVqgmbmkTDYjH269KTBxHhxUQAdKSow=
-github.com/antchfx/jsonquery v1.3.8 h1:fHF3LtvGboVC8tmQWWgUtkwZHw4Zfz2wyfRT+LNvhpM=
-github.com/antchfx/jsonquery v1.3.8/go.mod h1:6e+XJ33xNuNUCRLM9ldhXM4gDPJJkeASt8ZLc3QQ0zI=
-github.com/antchfx/xpath v1.3.9/go.mod h1:i54GszH55fYfBmoZXapTHN8T8tkcHfRgLyVwwqzXNcs=
+github.com/antchfx/jsonquery v1.4.0 h1:O4343PyjNzJObReY6uZfDSgtoXaoBourKB3dkr0gnwI=
+github.com/antchfx/jsonquery v1.4.0/go.mod h1:uOQnkMg6JupWK0kP1zfqoZgNMVJyZcmy93x3p0BCRT0=
 github.com/antchfx/xpath v1.4.0 h1:Tvlfhz9rO8UpGHHiUKC1+dqV5ajacWbQM+89ySFhF6k=
 github.com/antchfx/xpath v1.4.0/go.mod h1:i54GszH55fYfBmoZXapTHN8T8tkcHfRgLyVwwqzXNcs=
 github.com/armon/go-socks5 v0.0.0-20160902184237-e75332964ef5 h1:0CwZNZbxp69SHPdPJAN/hZIm0C4OItdklCFmMRWYpio=
